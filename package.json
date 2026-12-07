@@ -1,0 +1,28 @@
+{
+  "name": "seo-analyzer",
+  "version": "1.0.0",
+  "description": "Free SEO Analyzer. Audit the on-page SEO of any URL: title, meta, headings, canonical and Open Graph. By MACM.",
+  "license": "MIT",
+  "author": "Miguel Angel Colorado Marin (MACM)",
+  "homepage": "https://miguelacm.es/tools/seo-analyzer",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-icons": "^5.5.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
